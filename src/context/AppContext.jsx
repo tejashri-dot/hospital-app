@@ -58,7 +58,7 @@ const AppContextProvider = (props) => {
     userData,
     setUserData,
     loadUserData,
-    getDoctorsData,
+    
   };
 
   // useEffect to fetch the doctors data when the component mounts
